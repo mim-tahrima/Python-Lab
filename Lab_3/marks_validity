@@ -1,0 +1,20 @@
+Marks = [50, -100, -90, 200, 70, 99, 89, 80]
+
+for mark in Marks:
+
+    if mark < 0 or mark > 100:
+        print(mark, "is not valid")
+        continue
+
+    if 97 <= mark <= 100:
+        grade = "A+"
+    elif 93 <= mark <= 96:
+        grade = "A"
+    elif 90 <= mark <= 92:
+        grade = "A-"
+    elif 87 <= mark <= 89:
+        grade = "B+"
+    elif mark < 60:
+        grade = "F"
+
+    print(mark, "Grade:", grade)

@@ -1,0 +1,24 @@
+while True:
+    marks = input("Enter your marks: ")
+
+    if not marks.isdigit():
+        print("Please enter an integer.")
+        continue
+
+    marks = int(marks)
+    break
+
+if 97 <= marks <= 100:
+    grade = "A+"
+elif 93 <= marks <= 96:
+    grade = "A"
+elif 90 <= marks <= 92:
+    grade = "A-"
+elif 87 <= marks <= 89:
+    grade = "B+"
+elif 60 <= marks <= 86:
+    grade = "C"
+elif marks < 60:
+    grade = "F"
+
+print("Grade:", grade)

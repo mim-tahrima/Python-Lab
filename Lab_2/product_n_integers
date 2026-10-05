@@ -1,0 +1,9 @@
+n = int(input("Enter n: "))
+
+product = 1
+
+for i in range(n):
+    num = int(input("Enter an integer: "))
+    product = product * num
+
+print("Product =", product)
